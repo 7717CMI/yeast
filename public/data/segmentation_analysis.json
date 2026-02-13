@@ -1,0 +1,69 @@
+{
+  "Europe": {
+    "By Product Form": {
+      "Flacks": {},
+      "Granules": {},
+      "Powder": {}
+    },
+    "By Product Category": {
+      "Fortified Yeast": {},
+      "Unfortified": {}
+    },
+    "By Nature": {
+      "Organic": {},
+      "Conventional": {}
+    },
+    "By Source": {
+      "Molasses-Based Yeast": {},
+      "Sugar Beet-Based Yeast": {},
+      "Others (Corn Steep Liquor and Wheat Bran, etc.)": {}
+    },
+    "By End-Use Industry": {
+      "Food Industry": {
+        "Plant-Based Food Production": {},
+        "Processed Food": {},
+        "Health & Wellness": {},
+        "Dietary Supplements": {}
+      },
+      "Nutraceuticals": {
+        "Animal Feed & Agriculture": {},
+        "Livestock Feed": {},
+        "Poultry & Aquaculture Feed": {}
+      },
+      "Cosmetics & Personal Care": {
+        "Skin Care": {},
+        "Hair Care": {}
+      }
+    },
+    "By Packaging Type": {
+      "Bulk Packaging": {},
+      "Retail Packaging": {},
+      "Single-Serve Packets": {}
+    },
+    "By Distribution Channel": {
+      "B2B": {},
+      "B2C": {
+        "Online Retail": {
+          "Third Party E-Commerce Websites": {},
+          "Company / Brand owned Websites": {}
+        },
+        "Offline Retail": {
+          "Supermarkets/Hypermarkets": {},
+          "Specialty Stores": {},
+          "Others": {}
+        }
+      }
+    },
+    "By Region": {
+      "Europe": {
+        "Germany": {},
+        "U.K.": {},
+        "Italy": {},
+        "France": {},
+        "Spain": {},
+        "Russia": {},
+        "Rest of Europe": {}
+      }
+    }
+  }
+}
